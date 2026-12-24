@@ -1,0 +1,3 @@
+# Journal des changements
+
+- 2026-12-24 · SIN-7 (Linus 2) · Récap relu, docs seulement : fiche de `1-demarrer/` (faux positifs du scanner sur lui-même nommés, `.bat` à tester), raisons pour lesquelles `4-archi/` reste vide, une tâche « tester le `.bat` » dans `FABRICATION.md`. Vérifié : faits de `RESSOURCES.md` et `FABRICATION.md` comparés au code (imports, `process.env`, date de `b54d18e`, `audit.mjs` l. 23-26), lanceur `.sh` lancé (dépôt → code 1, dossier absent → message, dossier vide → « Aucun bloquant »), `etat.mjs` (pièces 1 à 3 à 100). Pas vérifié : `.bat` (pas de Windows), pièces 4 et 5 (pas faites).

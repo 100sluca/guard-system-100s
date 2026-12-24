@@ -73,3 +73,4 @@ Pas encore de carte : les pièces 4 (Floorplan, Archify) et 5 (Remotion) attende
 
 - Faire les cartes de `4-archi/` (`/recap-system-100s -a`) dans une session avec le plugin.
 - Préciser les décisions passées (auteur du dépôt).
+- Tester le lanceur `.bat` sous Windows (le `.sh` a été testé le 24/12/2026 sous WSL, Node v24.24.0).

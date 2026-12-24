@@ -1,6 +1,6 @@
 # Récap du projet guard-system-100s
 
-> Page écrite par `/recap-system-100s` le 24/12/2026, au commit `b54d18e`. Ne pas la modifier à la main : relancer `/recap-system-100s`.
+> Page écrite par `/recap-system-100s` le 24/12/2026, au commit `a09e7cd`. Ne pas la modifier à la main : relancer `/recap-system-100s`.
 
 | | Pièce | Fraîcheur | État | Prochaine action |
 |:-:|---|---|---|---|
